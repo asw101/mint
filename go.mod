@@ -1,6 +1,6 @@
 module github.com/asw101/mint
 
-go 1.26.5
+go 1.26.11
 
 require tailscale.com v1.102.2
 
